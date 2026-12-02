@@ -419,15 +419,15 @@
   .skills .item.logos { margin-top: 8px; line-height: 1; }
   .skills .item.logos .tool-logo { width: 40px; height: 40px; margin: 0 9px; }
   .skills .item.logos .tool-logo img { width: 40px; height: 40px; }
-  .resume {display: block; margin-top: 32px; font-family: var(--font-pixel);
+  .profile {display: block; margin-top: 32px; font-family: var(--font-pixel);
   font-size: 1.5rem;letter-spacing: .12em; text-align: right;color: rgb(255, 60, 0); animation: textBlink 1.5s step-end infinite;}
 
   /* 깜빡임 효과 */
   @keyframes textBlink {50% {opacity: 0;}}
 
   /* 마우스를 올리면 깜빡임 정지 */
-  .resume:hover { animation: none; opacity: 1;color: var(--accent);}
-  @media (prefers-reduced-motion: reduce) {.resume {animation: none;}}
+  .profile:hover { animation: none; opacity: 1;color: var(--accent);}
+  @media (prefers-reduced-motion: reduce) {.profile {animation: none;}}
   /* ---------- ABOUT 캐릭터 (왼쪽 캐릭터 + 오른쪽 소개) ----------
      이미지 파일: images/character.png / 크기는 .about-char 의 height 로 조절 */
   .about-body { display: flex; align-items: center; justify-content: center; gap: clamp(32px, 7vw, 110px);}
@@ -656,7 +656,7 @@
     .pc-body { padding: 14px 14px 18px; }
     .steps.n5, .steps.n8 { grid-template-columns: minmax(0, 1fr); }   /* 단계 카드를 한 줄에 하나씩 */
     .skills .head { font-size: 1.125rem; }
-    .resume { font-size: 1.125rem; }
+    .profile { font-size: 1.125rem; }
   }
   @media (max-width: 360px) {
     .logo { font-size: .75rem; letter-spacing: .04em; }
@@ -1205,7 +1205,7 @@
     </div>
 
     <!-- 이력서 PDF -->
-    <a class="resume" href="images/resume.png" target="_blank" rel="noopener">PROFILE</a>
+    <a class="profile" href="images/profile.png" target="_blank" rel="noopener">PROFILE</a>
   </div>
 </div>
 
